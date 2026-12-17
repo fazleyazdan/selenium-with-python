@@ -4,7 +4,7 @@ from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.common.by import By
-
+ 
 options = webdriver.ChromeOptions()
 options.add_experimental_option("detach", True)
 ser_obj = Service("C:\Drivers\chromedriver\chromedriver.exe")
